@@ -1,0 +1,6 @@
+{
+  "name": "english-coach",
+  "version": "0.3.0",
+  "description": "Checks the English of each prompt you send and shows the fixes above the prompt",
+  "types": "./types/index.d.ts"
+}

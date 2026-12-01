@@ -1,0 +1,5 @@
+{
+  "name": "english-coach-local",
+  "owner": { "name": "local" },
+  "plugins": [{ "name": "english-coach", "source": "./" }]
+}
